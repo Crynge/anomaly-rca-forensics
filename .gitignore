@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Data & Models
+data/*.csv
+data/*.parquet
+data/*.feather
+models/*.pt
+models/*.pth
+models/*.onnx
+checkpoints/
+
+# Logs
+logs/*.log
+logs/*.json
+*.log
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+notebooks/*.ipynb
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project Specific
+*.db
+*.sqlite3
+redis-dump.rdb
+neo4j-data/
+clickhouse-data/
+reports/generated/
+ui/node_modules/
+ui/dist/
+ui/build/
